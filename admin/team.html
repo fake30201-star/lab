@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفريق | معمل عيار</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d3543">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/admin.css">
+</head>
+<body class="admin" data-page="team">
+<div class="demo-badge" role="note"><span></span>نسخة عرض (Demo)</div>
+<div class="admin-shell">
+  <aside class="admin-side">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c3.2 3.8 5.7 6.7 5.7 9.9a5.7 5.7 0 0 1-11.4 0c0-3.2 2.5-6.1 5.7-9.9Z"/><path d="m9.4 12.6 1.9 1.9 3.4-3.6"/></svg></span>
+      <span>معمل عيار<small>لوحة التحكم</small></span>
+    </a>
+    <nav><a href="index.html" data-nav="overview">نظرة عامة</a><a href="orders.html" data-nav="orders">الطلبات</a><a href="tests.html" data-nav="tests">التحاليل والأسعار</a><a href="team.html" data-nav="team">الفريق</a><a href="settings.html" data-nav="settings">الإعدادات</a></nav>
+    <div class="side-foot">
+      <a href="../index.html">↗ عرض الموقع</a>
+      <button type="button" data-logout>تسجيل الخروج</button>
+    </div>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-top">
+      <div>
+        <h1>الفريق</h1>
+        <div class="who" id="whoName"></div>
+      </div>
+      <span class="spacer"></span>
+      <a class="btn btn-ghost btn-sm" href="../team.html">شوف صفحة الفريق</a>
+    </div>
+    
+    
+<div class="section-card">
+  <div class="section-head"><h2>أعضاء الفريق</h2></div>
+  <div class="rows-head team"><span>الاسم</span><span>التخصص / الدور</span><span>الأيام</span><span>إجراءات</span></div>
+  <div class="rows" id="teamRows"></div>
+</div>
+<form class="section-card" id="addMemberForm">
+  <div class="section-head"><h2>إضافة عضو</h2></div>
+  <div class="form-row">
+    <div class="field"><label for="mName">الاسم</label><input class="input" id="mName" placeholder="د. ..."></div>
+    <div class="field"><label for="mRole">التخصص / الدور</label><input class="input" id="mRole" placeholder="أخصائي ..."></div>
+  </div>
+  <div class="form-row">
+    <div class="field"><label for="mDays">الأيام</label><input class="input" id="mDays" placeholder="السبت · الاثنين · الأربعاء"></div>
+    <div class="field"><label for="mBio">نبذة (اختياري)</label><input class="input" id="mBio" placeholder="سطر أو سطرين"></div>
+  </div>
+  <button class="btn btn-primary" type="submit">إضافة للفريق</button>
+</form>
+
+  </main>
+</div>
+<div class="modal-host" id="modalHost">
+  <div class="modal">
+    <div id="modalBody"></div>
+    <div class="modal-actions"><button class="btn btn-ghost" type="button" data-close-modal>إغلاق</button></div>
+  </div>
+</div>
+<div class="toast-host"></div>
+<script src="../assets/data.js"></script>
+<script src="../assets/store.js"></script>
+<script src="../assets/admin.js"></script>
+</body>
+</html>

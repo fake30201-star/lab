@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الإعدادات | معمل عيار</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d3543">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/admin.css">
+</head>
+<body class="admin" data-page="settings">
+<div class="demo-badge" role="note"><span></span>نسخة عرض (Demo)</div>
+<div class="admin-shell">
+  <aside class="admin-side">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c3.2 3.8 5.7 6.7 5.7 9.9a5.7 5.7 0 0 1-11.4 0c0-3.2 2.5-6.1 5.7-9.9Z"/><path d="m9.4 12.6 1.9 1.9 3.4-3.6"/></svg></span>
+      <span>معمل عيار<small>لوحة التحكم</small></span>
+    </a>
+    <nav><a href="index.html" data-nav="overview">نظرة عامة</a><a href="orders.html" data-nav="orders">الطلبات</a><a href="tests.html" data-nav="tests">التحاليل والأسعار</a><a href="team.html" data-nav="team">الفريق</a><a href="settings.html" data-nav="settings">الإعدادات</a></nav>
+    <div class="side-foot">
+      <a href="../index.html">↗ عرض الموقع</a>
+      <button type="button" data-logout>تسجيل الخروج</button>
+    </div>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-top">
+      <div>
+        <h1>الإعدادات</h1>
+        <div class="who" id="whoName"></div>
+      </div>
+      <span class="spacer"></span>
+      <a class="btn btn-ghost btn-sm" href="../index.html">عرض الموقع</a>
+    </div>
+    
+    
+<form class="section-card" id="settingsForm">
+  <div class="section-head"><h2>بيانات المعمل</h2></div>
+  <div class="form-row">
+    <div class="field"><label for="s_name">اسم المعمل</label><input class="input" id="s_name"></div>
+    <div class="field"><label for="s_short">الاسم المختصر</label><input class="input" id="s_short"></div>
+  </div>
+  <div class="field"><label for="s_address">العنوان</label><input class="input" id="s_address"></div>
+  <div class="form-row">
+    <div class="field"><label for="s_hours">مواعيد العمل</label><input class="input" id="s_hours"></div>
+    <div class="field"><label for="s_hours2">مواعيد يوم الجمعة</label><input class="input" id="s_hours2"></div>
+  </div>
+  <div class="form-row">
+    <div class="field"><label for="s_collect_fee">رسم السحب من المنزل (ج.م)</label><input class="input" id="s_collect_fee" type="number" min="0" step="5"></div>
+    <div class="field"><label for="s_free_over">السحب مجاني فوق (ج.م)</label><input class="input" id="s_free_over" type="number" min="0" step="50"></div>
+  </div>
+  <div class="field" style="max-width:280px"><label for="s_min_order">أقل قيمة للطلب (ج.م)</label><input class="input" id="s_min_order" type="number" min="0" step="10"></div>
+  <div class="field">
+    <label for="s_wa_template">رسالة النتيجة على واتساب</label>
+    <textarea class="textarea" id="s_wa_template" rows="3"></textarea>
+    <span class="hint">متغيرات: {patient} اسم العميل، {order} رقم الطلب، {lab} اسم المعمل.</span>
+  </div>
+  <div class="card card-pad" style="background:#f5f8f7;margin-bottom:14px">
+    <div class="small muted" style="margin-bottom:4px">شكل الرسالة:</div>
+    <p class="small" id="waPreview"></p>
+  </div>
+  <button class="btn btn-primary" type="submit">حفظ الإعدادات</button>
+</form>
+<div class="section-card" style="background:#fdf8ef;border-color:#f0e0c6">
+  <p class="small" style="color:#7c5a20"><b>ملاحظة:</b> الإعدادات بتتحفظ في المتصفح (نسخة عرض). زرار واتساب في الطلبات بيفتح رسالة جاهزة، ومش بيبعت حاجة من الموقع.</p>
+</div>
+
+  </main>
+</div>
+<div class="modal-host" id="modalHost">
+  <div class="modal">
+    <div id="modalBody"></div>
+    <div class="modal-actions"><button class="btn btn-ghost" type="button" data-close-modal>إغلاق</button></div>
+  </div>
+</div>
+<div class="toast-host"></div>
+<script src="../assets/data.js"></script>
+<script src="../assets/store.js"></script>
+<script src="../assets/admin.js"></script>
+</body>
+</html>

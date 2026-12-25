@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دخول لوحة التحكم | معمل عيار</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/admin.css">
+</head>
+<body class="admin" data-page="login">
+<div class="demo-badge" role="note"><span></span>نسخة عرض (Demo)</div>
+<div class="login-wrap">
+  <form class="login-card" id="loginForm" autocomplete="off">
+    <div class="brand" style="margin-bottom:16px">
+      <span class="brand-mark"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c3.2 3.8 5.7 6.7 5.7 9.9a5.7 5.7 0 0 1-11.4 0c0-3.2 2.5-6.1 5.7-9.9Z"/><path d="m9.4 12.6 1.9 1.9 3.4-3.6"/></svg></span>
+      <span>معمل عيار<small>لوحة التحكم</small></span>
+    </div>
+    <h1>دخول المسؤولين</h1>
+    <p class="sub">لوحة تحكم تجريبية — الطلبات والتعديلات بتتحفظ في المتصفح اللي بتفتح منه.</p>
+    <div class="login-hint">بيانات الدخول في نسخة العرض: <b dir="ltr">admin</b> / <b dir="ltr">demo1234</b></div>
+    <div class="field"><label for="lUser">اسم المستخدم</label><input class="input" id="lUser" value="admin" dir="ltr"></div>
+    <div class="field"><label for="lPass">كلمة السر</label><input class="input" id="lPass" type="password" value="demo1234" dir="ltr"></div>
+    <button class="btn btn-primary btn-block" type="submit">دخول</button>
+    <p class="login-err" id="loginErr" hidden></p>
+    <p class="small muted" style="margin-top:16px"><a href="../index.html" style="color:var(--brand)">↩ رجوع للموقع</a></p>
+  </form>
+</div>
+<script src="../assets/data.js"></script>
+<script src="../assets/store.js"></script>
+<script src="../assets/admin.js"></script>
+</body>
+</html>
